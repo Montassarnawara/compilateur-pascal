@@ -1,4 +1,4 @@
-# 🔧 Compilateur Pascal - Analyseur Lexical et Syntaxique
+#  Compilateur Pascal - Analyseur Lexical et Syntaxique
 
 **Créé par : Montassar Nawara**  
 **Institution : ENSI UMA**  
@@ -6,7 +6,7 @@
 
 ---
 
-## 📋 Description du Projet
+##  Description du Projet
 
 Ce projet implémente un **compilateur simplifié** pour un langage de type Pascal. Il effectue :
 1. **Analyse Lexicale** : Reconnaissance des tokens (mots-clés, identificateurs, nombres, opérateurs)
