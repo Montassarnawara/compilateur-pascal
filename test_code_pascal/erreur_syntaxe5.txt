@@ -1,0 +1,6 @@
+program erreur5;
+var x : integer;
+begin
+  x := 5;
+  writeln(x);
+end

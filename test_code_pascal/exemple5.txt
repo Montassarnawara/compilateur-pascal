@@ -1,0 +1,10 @@
+program exemple5;
+var a, b : integer;
+begin
+  read(a);
+  read(b);
+  if a > b then 
+    write(a) 
+  else 
+    write(b);
+end.

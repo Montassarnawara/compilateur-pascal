@@ -1,0 +1,8 @@
+program exemple3;
+var n, compteur : integer;
+begin
+  n := 5;
+  compteur := 0;
+  while compteur < n do compteur := compteur + 1;
+  writeln(compteur);
+end.

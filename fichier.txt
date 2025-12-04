@@ -1,0 +1,7 @@
+program exemple;
+var x, y : integer;
+begin
+  x := 5;
+  y := x + 3;
+  writeln(y);
+end.

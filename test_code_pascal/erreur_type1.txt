@@ -1,0 +1,9 @@
+program erreur_type1;
+var x : char;
+var y : integer;
+begin
+  x := 65;
+  y := 5;
+  writeln(x);
+  writeln(y);
+end.

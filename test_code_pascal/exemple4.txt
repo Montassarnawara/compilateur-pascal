@@ -1,0 +1,8 @@
+program exemple4;
+var x, y, z : integer;
+begin
+  x := 3;
+  y := 4;
+  z := x * y + 2;
+  if z > 10 then writeln(z) else writeln(x);
+end.

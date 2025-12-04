@@ -1,0 +1,8 @@
+program exemple2;
+var a, b, resultat : integer;
+begin
+  a := 10;
+  b := 20;
+  resultat := a + b;
+  writeln(resultat);
+end.

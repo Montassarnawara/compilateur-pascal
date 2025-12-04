@@ -1,0 +1,6 @@
+program erreur6;
+var x : integer;
+begin
+  if x > 5 then
+    writeln(x);
+end.

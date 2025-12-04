@@ -1,0 +1,7 @@
+program testvar;
+var x : integer;
+begin
+  x := 5;
+  y := 10;
+  writeln(x);
+end.

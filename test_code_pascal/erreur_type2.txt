@@ -1,0 +1,9 @@
+program erreur_type2;
+var x : integer;
+var nom : char;
+begin
+  x := 100;
+  nom := 90;
+  writeln(x);
+  writeln(nom);
+end.

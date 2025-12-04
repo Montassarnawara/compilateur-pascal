@@ -1,0 +1,8 @@
+program testerreur;
+var x : integer;
+var c : char;
+begin
+  x := 5;
+  c := x + 3;
+  writeln(c);
+end.
