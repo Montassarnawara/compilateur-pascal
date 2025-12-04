@@ -1,0 +1,22 @@
+# Fichiers exécutables
+*.exe
+*.out
+*.o
+
+# Fichiers de sortie générés
+codeInterm.txt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*~

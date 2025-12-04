@@ -1,6 +1,11 @@
-# Analyseur Lexical et Syntaxique avec Génération de Code Intermédiaire
+# 🔧 Compilateur Pascal - Analyseur Lexical et Syntaxique
 
-# cree par montassar nawara 
+**Créé par : Montassar Nawara**  
+**Institution : ENSI UMA**  
+**Cours : Compilation**
+
+---
+
 ## 📋 Description du Projet
 
 Ce projet implémente un **compilateur simplifié** pour un langage de type Pascal. Il effectue :
@@ -648,11 +653,26 @@ Symbole inattendu: 'xxx' (code=N)
 
 ## 📚 Ressources
 
-- **Fichier source** : `analyseur lexicale.c` (516 lignes)
-- **Exemples** : `fichier.txt`, `exemple2.txt`, `exemple3.txt`, `exemple4.txt`, `exemple5.txt`
+- **Fichier source** : `version_finale.cpp`
+- **Exemples de test** : Dossier `test_code_pascal/`
+  - `exemple2.txt` à `exemple5.txt` : Exemples fonctionnels
+  - `exemple_complexe.txt` : Programme avec boucles et conditions
+  - `erreur_syntaxe1.txt` à `erreur_syntaxe6.txt` : Tests d'erreurs syntaxiques
+  - `erreur_type1.txt` et `erreur_type2.txt` : Tests d'erreurs de typage
 - **Sortie** : `codeInterm.txt`
+- **Documentation** : `GUIDE_REFERENCE.md`, `GUIDE_COMPILATION_TEST.md`, `EXEMPLES_OUTPUT.md`
 
 ---
 
-**Projet réalisé dans le cadre du cours de Compilation - ENSI UMA**
+## 👨‍💻 Auteur
+
+**Montassar Nawara**  
+École Nationale des Sciences de l'Informatique (ENSI UMA)  
+Projet réalisé dans le cadre du cours de Compilation
+
+---
+
+## 📄 Licence
+
+Ce projet est réalisé à des fins éducatives dans le cadre du programme de l'ENSI UMA.
 
